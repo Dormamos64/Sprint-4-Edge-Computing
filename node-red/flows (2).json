@@ -1,0 +1,739 @@
+[
+    {
+        "id": "a6bde8c4b2dcffe8",
+        "type": "tab",
+        "label": "Fluxo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "fb36c50fd2359ebd",
+        "type": "tab",
+        "label": "Fluxo 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "fa6fd83727ae761a",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "test.mosquitto.org",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "c526251194e53dc6",
+        "type": "ui_tab",
+        "name": "Ambiente",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "8b6675381dc18a59",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "b8a9ec72d767ee67",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "c526251194e53dc6",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "84cdf0a7c973f2c2",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ac923735844670b7",
+        "type": "ui_group",
+        "name": "Passa a Bola",
+        "tab": "c526251194e53dc6",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9c4a2eec2cdedbb7",
+        "type": "mqtt in",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Sensor 'Passa a Bola'",
+        "topic": "sensor/dht/rafaelts",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "fa6fd83727ae761a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 260,
+        "wires": [
+            [
+                "f3d9b740d0166863",
+                "a3fc369d720b2114",
+                "6d788d211ab531d1",
+                "3c5f9d080d5e8064",
+                "c8a4679eaf739565",
+                "ca52eb679936f3bb"
+            ]
+        ]
+    },
+    {
+        "id": "f3d9b740d0166863",
+        "type": "function",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Extrair Temperatura",
+        "func": "msg.payload = msg.payload.Temperatura;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 80,
+        "wires": [
+            [
+                "2cd8628375396ed1",
+                "3229c9eb3620a28e"
+            ]
+        ]
+    },
+    {
+        "id": "a3fc369d720b2114",
+        "type": "function",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Extrair Umidade",
+        "func": "msg.payload = msg.payload.Umidade;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 140,
+        "wires": [
+            [
+                "42cb4d6f2c989c09"
+            ]
+        ]
+    },
+    {
+        "id": "6d788d211ab531d1",
+        "type": "function",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Extrair Velocidade",
+        "func": "msg.payload = msg.payload.Velocidade;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 200,
+        "wires": [
+            [
+                "8764a9d4e9131cae",
+                "a79eeacfdf9e8e08"
+            ]
+        ]
+    },
+    {
+        "id": "3c5f9d080d5e8064",
+        "type": "function",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Extrair Distância 1",
+        "func": "msg.payload = msg.payload.Distancia1;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 300,
+        "wires": [
+            [
+                "ed22c2feb0010e24"
+            ]
+        ]
+    },
+    {
+        "id": "c8a4679eaf739565",
+        "type": "function",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Extrair Distância 2",
+        "func": "msg.payload = msg.payload.Distancia2;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 360,
+        "wires": [
+            [
+                "391b0341e2a9ee24"
+            ]
+        ]
+    },
+    {
+        "id": "ca52eb679936f3bb",
+        "type": "function",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Extrair Tempo",
+        "func": "msg.payload = msg.payload.Tempo;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 420,
+        "wires": [
+            [
+                "f9b80cfcc8b6e55f"
+            ]
+        ]
+    },
+    {
+        "id": "2cd8628375396ed1",
+        "type": "ui_gauge",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "group": "ac923735844670b7",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperatura",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 590,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "42cb4d6f2c989c09",
+        "type": "ui_gauge",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "group": "ac923735844670b7",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Umidade",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 580,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "8764a9d4e9131cae",
+        "type": "ui_gauge",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "group": "ac923735844670b7",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Velocidade",
+        "label": "cm/s",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 590,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "ed22c2feb0010e24",
+        "type": "ui_gauge",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "group": "ac923735844670b7",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Distancia1",
+        "label": "m",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 590,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "391b0341e2a9ee24",
+        "type": "ui_gauge",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "group": "ac923735844670b7",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Distancia1",
+        "label": "m",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 590,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "f9b80cfcc8b6e55f",
+        "type": "ui_gauge",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "group": "ac923735844670b7",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Tempo",
+        "label": "s",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 570,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "3229c9eb3620a28e",
+        "type": "switch",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Verifica Temperatura > 40",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "40",
+                "vt": "num"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 1,
+        "x": 630,
+        "y": 40,
+        "wires": [
+            [
+                "a5f2d13cb7a37616"
+            ]
+        ]
+    },
+    {
+        "id": "a79eeacfdf9e8e08",
+        "type": "switch",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Verifica Velocidade == 0",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "0",
+                "vt": "num"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 1,
+        "x": 630,
+        "y": 240,
+        "wires": [
+            [
+                "75df6eee474e4adb"
+            ]
+        ]
+    },
+    {
+        "id": "3a612d579f85c3bd",
+        "type": "ui_switch",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "label": "Ligar/Desligar Sistema",
+        "tooltip": "",
+        "group": "ac923735844670b7",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": true,
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": false,
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 420,
+        "y": 580,
+        "wires": [
+            [
+                "54de710beb386521"
+            ]
+        ]
+    },
+    {
+        "id": "54de710beb386521",
+        "type": "mqtt out",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "",
+        "topic": "led/control/rafaelts",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "fa6fd83727ae761a",
+        "x": 650,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "a5f2d13cb7a37616",
+        "type": "change",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Formatar Alerta Vermelho",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Temperatura inadequada para jogo: {{payload}}°C",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "error",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 870,
+        "y": 40,
+        "wires": [
+            [
+                "b007dd653a443aa7"
+            ]
+        ]
+    },
+    {
+        "id": "75df6eee474e4adb",
+        "type": "change",
+        "z": "a6bde8c4b2dcffe8",
+        "name": "Formatar Alerta Amarelo",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Jogador parado! {{payload}} cm/s",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "warning",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 870,
+        "y": 240,
+        "wires": [
+            [
+                "4d8c158f4b9d2833"
+            ]
+        ]
+    },
+    {
+        "id": "b007dd653a443aa7",
+        "type": "ui_toast",
+        "z": "a6bde8c4b2dcffe8",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "",
+        "x": 1090,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "4d8c158f4b9d2833",
+        "type": "ui_toast",
+        "z": "a6bde8c4b2dcffe8",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "",
+        "x": 1090,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "a3cc681d596a6f95",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
