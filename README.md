@@ -74,7 +74,7 @@ Para replicar este projeto, siga os passos abaixo:
 
 1.  **Clone este repositório:**
     ```bash
-    git clone [URL-DO-SEU-REPOSITÓRIO]
+    git clone (https://github.com/Dormamos64/Sprint-4-Edge-Computing.git)
     ```
 
 2.  **Configure o Wokwi:**
